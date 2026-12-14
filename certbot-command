@@ -4,6 +4,7 @@ certbot certonly \
     --webroot --webroot-path /srv/nginx \
     --no-eff-email \
     --key-type ecdsa \
+    --elliptic-curve secp384r1 \
     --reuse-key \
     --deploy-hook "nginx -s reload" \
     -d hostname.of.your.server
