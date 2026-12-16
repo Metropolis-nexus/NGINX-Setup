@@ -6,5 +6,6 @@ certbot certonly \
     --key-type ecdsa \
     --elliptic-curve secp384r1 \
     --reuse-key \
+    --required-profile shortlived \
     --deploy-hook "nginx -s reload" \
     -d hostname.of.your.server
